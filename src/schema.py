@@ -1,3 +1,4 @@
+```python
 from pyspark.sql.types import StructType, StructField, StringType, IntegerType
 
 def get_player_schema():
@@ -11,3 +12,4 @@ def get_player_schema():
         StructField("Salary", StringType()),
         StructField("UpdatedAt", StringType())
     ])
+```
